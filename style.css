@@ -1,0 +1,150 @@
+body {
+    background: #1e1e1e;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background: #2a2a2a;
+    border-bottom: 2px solid #00aaff;
+    padding: 15px 0;
+}
+
+
+.header-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #00aaff;
+}
+
+nav a {
+    color: #e0e0e0;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 1.1em;
+}
+
+nav a:hover {
+    color: #00aaff;
+}
+
+.main-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 20px;
+}
+
+.sidebar {
+    flex: 1;
+    background: #2a2a2a;
+    padding: 20px;
+    border-radius: 8px;
+    height: fit-content;
+}
+
+.content {
+    flex: 3;
+    background: #252525;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+h1, h2, h3 {
+    color: #00aaff;
+    margin-top: 0;
+}
+
+abbr {
+    text-decoration: underline dotted;
+    cursor: help;
+    color: #fff;
+}
+
+blockquote {
+    border-left: 5px solid #00aaff;
+    background: #333;
+    margin: 20px 0;
+    padding: 15px 20px;
+    font-style: italic;
+}
+
+mark {
+    background-color: #ffeb3b;
+    color: #000;
+    padding: 0 5px;
+    border-radius: 3px;
+}
+
+del {
+    color: #f44336;
+}
+
+ins {
+    color: #4caf50;
+    text-decoration: none;
+    border-bottom: 2px solid #4caf50;
+}
+
+address {
+    font-style: normal;
+    background: #333;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid #444;
+}
+
+address a {
+    color: #00aaff;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    background: #2a2a2a;
+    border-top: 1px solid #444;
+}
+
+@media (max-width: 768px) {
+    .header-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .main-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .content {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
